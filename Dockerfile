@@ -1,4 +1,4 @@
-FROM registry.access.redhat.com/ubi10/python-314-minimal@sha256:2cbf5dc78289094e982ed9acd10cf1739bc09681816843246d2e04a43a9328e8 AS base
+FROM registry.access.redhat.com/ubi10/python-314-minimal@sha256:a855d75519bd86810b7ae14b12002388e300c14902a9355cac77dacfbd9635b7 AS base
 # er-outputs-secrets version. keep in sync with pyproject.toml
 LABEL konflux.additional-tags="0.4.0"
 COPY LICENSE /licenses/
